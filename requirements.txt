@@ -1,0 +1,4 @@
+numpy==2.4.4
+PyYAML==6.0.2
+torch==2.11.0
+torchvision==0.26.0
