@@ -1,4 +1,4 @@
-# Anonymous Release Scope
+# RGCPR Code Release Scope
 
 ## Included
 
@@ -25,9 +25,9 @@ does not select those compatibility modes; the released default is RGCPR.
 - Plotting, statistical aggregation, paper-table, and figure-generation code.
 - Manuscript source, reviewer reports, planning notes, and local documentation.
 - Historical BRIDGE-PFL, mobile-cache, synthetic exploration, and retired launchers.
-- Git history and local environment metadata.
+- Private development history and local environment metadata.
 
-## Before Publishing
+## Verify a checkout
 
 Run:
 
@@ -36,5 +36,5 @@ python3 scripts/verify_release.py
 python3 -m unittest discover -s tests -p 'test_*.py'
 ```
 
-Then create the anonymous repository from the contents of this directory, not
-from its parent directory and not by preserving the original Git history.
+The research-paper citation is in `CITATION.cff`. The public repository contains
+the method and runnable configurations, not the manuscript or experiment data.

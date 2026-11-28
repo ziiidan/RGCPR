@@ -1,4 +1,9 @@
-# RGCPR: Anonymous Research Code
+# RGCPR: Receiver-Guided Cached Prompt Relay
+
+Official code for **Guard Before You Remember: Receiver-Guided Cached Prompt
+Relay for Decentralized Continual Learning**, DAI 2026, by Ziming Wang,
+Jianrong Wang, Dengcheng Hu, Qi Li, and Shiwen Lu (Tianjin University).
+[Paper DOI](https://doi.org/10.1145/3872292.3872351) · [OpenReview](https://openreview.net/forum?id=YOgtIM6C9Y).
 
 This repository contains the core implementation of Receiver-Guided Cached
 Prompt Relay (RGCPR) for decentralized continual visual learning under
@@ -155,9 +160,8 @@ tests/test_core.py           Public contract and mechanism tests
 run_rgcp.py                  Configurable Python entry point
 ```
 
-## Anonymity
+## Citation and license
 
-The release uses no author names, affiliations, email addresses, local absolute
-paths, experiment results, or repository history. Keep the public repository
-anonymous during double-blind review and avoid linking it from an identifiable
-personal account.
+Use GitHub's **Cite this repository** action for the paper citation. The source
+code is distributed under the [MIT license](LICENSE); the paper is licensed
+separately under CC BY 4.0.

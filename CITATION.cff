@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite the DAI 2026 paper when using this software."
+title: "RGCPR: Receiver-Guided Cached Prompt Relay"
+type: software
+license: MIT
+repository-code: "https://github.com/ziiidan/RGCPR"
+authors:
+  - {given-names: Ziming, family-names: Wang}
+  - {given-names: Jianrong, family-names: Wang}
+  - {given-names: Dengcheng, family-names: Hu}
+  - {given-names: Qi, family-names: Li}
+  - {given-names: Shiwen, family-names: Lu}
+preferred-citation:
+  type: conference-paper
+  title: "Guard Before You Remember: Receiver-Guided Cached Prompt Relay for Decentralized Continual Learning"
+  authors:
+    - {given-names: Ziming, family-names: Wang}
+    - {given-names: Jianrong, family-names: Wang}
+    - {given-names: Dengcheng, family-names: Hu}
+    - {given-names: Qi, family-names: Li}
+    - {given-names: Shiwen, family-names: Lu}
+  collection-title: "The 8th International Conference on Distributed Artificial Intelligence (DAI 2026)"
+  year: 2026
+  doi: "10.1145/3872292.3872351"

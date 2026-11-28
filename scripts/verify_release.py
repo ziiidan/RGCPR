@@ -23,6 +23,7 @@ REQUIRED = {
     "README.md",
     "RELEASE_SCOPE.md",
     "LICENSE",
+    "CITATION.cff",
     "requirements.txt",
     "run_rgcp.py",
     "scripts/run_rgcp.sh",
@@ -70,8 +71,9 @@ def fail(message: str) -> None:
 
 
 def main() -> None:
-    directories = [path for path in ROOT.rglob("*") if path.is_dir()]
-    files = [path for path in ROOT.rglob("*") if path.is_file()]
+    paths = [p for p in ROOT.rglob("*") if ".git" not in p.relative_to(ROOT).parts]
+    directories = [path for path in paths if path.is_dir()]
+    files = [path for path in paths if path.is_file()]
     relative_files = {path.relative_to(ROOT).as_posix() for path in files}
 
     missing = sorted(REQUIRED - relative_files)
@@ -106,7 +108,7 @@ def main() -> None:
                 fail(f"{label} found in {relative}")
 
     print(
-        "PASS: anonymous core-code release contains no datasets, results, "
+        "PASS: public core-code release contains no datasets, results, "
         "figures, model weights, archives, absolute user paths, or email addresses"
     )
 
